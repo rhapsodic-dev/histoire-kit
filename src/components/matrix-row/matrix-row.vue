@@ -25,6 +25,7 @@ const classNames = useBMC(props, 'hst-kit-matrix-row', {
 .hst-kit-matrix-row {
   display: grid;
   grid-template-columns: var(--hst-kit-matrix-columns);
+  grid-column: 1 / -1;
   gap: var(--hst-kit-matrix-column-gap);
   align-items: center;
 
