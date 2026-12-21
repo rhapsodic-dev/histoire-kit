@@ -9,7 +9,6 @@ export function createHistoireKitConfigDefaults(): HistoireUserConfig {
     defaultStoryProps: {
       layout: {
         type: 'single',
-        iframe: true,
       },
     },
     outDir: 'histoire-static',
