@@ -1,6 +1,6 @@
 {
   "name": "@rhapsodic/histoire-kit",
-  "version": "1.5.1",
+  "version": "2.0.0",
   "description": "Composable Histoire configuration, setup, and story helpers for Rhapsodic projects",
   "license": "MIT",
   "type": "module",
@@ -70,9 +70,9 @@
     "@rhapsodic/bem-classnames-vue": "2.1.0"
   },
   "peerDependencies": {
-    "@histoire/plugin-nuxt": "^1.0.0-beta.1",
-    "@histoire/plugin-vue": "^1.0.0-beta.1",
-    "histoire": "^1.0.0-beta.1",
+    "@histoire/plugin-nuxt": "^1.0.0-beta.2",
+    "@histoire/plugin-vue": "^1.0.0-beta.2",
+    "histoire": "^1.0.0-beta.2",
     "vue": "^3.5.26"
   },
   "peerDependenciesMeta": {
@@ -83,8 +83,8 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.1",
     "@commitlint/config-conventional": "^21.2.0",
-    "@histoire/plugin-nuxt": "1.0.0-beta.1",
-    "@histoire/plugin-vue": "1.0.0-beta.1",
+    "@histoire/plugin-nuxt": "1.0.0-beta.7",
+    "@histoire/plugin-vue": "1.0.0-beta.7",
     "@rhapsodic/eslint-config": "^1.1.0",
     "@rhapsodic/stylelint-config": "^1.0.1",
     "@types/node": "^24.0.0",
@@ -92,7 +92,7 @@
     "bumpp": "^11.1.0",
     "eslint": "^10.7.0",
     "eslint-plugin-vuejs-accessibility": "^2.5.0",
-    "histoire": "1.0.0-beta.1",
+    "histoire": "1.0.0-beta.7",
     "lint-staged": "^17.0.8",
     "sass-embedded": "^1.100.0",
     "simple-git-hooks": "^2.13.1",
